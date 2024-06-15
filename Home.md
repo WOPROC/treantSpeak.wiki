@@ -59,6 +59,8 @@ The big ones are as follows:
 /lan {language}: Toggle on the desired language. You will continue to speak this language until you toggle it off, or you fail to meet the Buff Requirements.
 * **Example: /lan treant**
 
+/ts {p/party}: Activates party mode. Having no input with a target will whisper translate to that person. Having no input with no target will disable all translation methods.
+* **Example: /ts p**
 
 # That's It
 
